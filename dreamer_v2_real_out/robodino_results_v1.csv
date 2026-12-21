@@ -1,0 +1,22 @@
+task,model,feats,n,balacc,ci_lo,ci_hi,auc,subj_mean,p_wilcoxon
+Valence | extreme tertiles,RoboDINO EEG+ECG,RoboDINO-fold,283,0.615,0.55,0.676,0.642,0.619,0.002
+Valence | extreme tertiles,RoboDINO EEG only,RoboDINO-fold,283,0.597,0.538,0.654,0.662,0.595,0.008
+Valence | extreme tertiles,RoboDINO ECG only,RoboDINO-fold,283,0.562,0.496,0.618,0.571,0.559,0.072
+Valence | extreme tertiles,RoboDINO + handcrafted,RoboDINO-fold,283,0.622,0.561,0.673,0.635,0.61,0.002
+Valence | extreme tertiles,Random-init encoder,baseline,283,0.527,0.476,0.582,0.534,0.531,0.199
+Valence | extreme tertiles,Handcrafted (same probe),baseline,283,0.579,0.529,0.63,0.612,0.576,0.01
+Valence | extreme tertiles,Handcrafted LR k=40 (notebook pipeline),baseline,283,0.625,0.559,0.689,0.645,0.619,0.002
+Arousal | extreme tertiles,RoboDINO EEG+ECG,RoboDINO-fold,281,0.53,0.46,0.602,0.574,0.552,0.172
+Arousal | extreme tertiles,RoboDINO EEG only,RoboDINO-fold,281,0.548,0.484,0.605,0.556,0.553,0.027
+Arousal | extreme tertiles,RoboDINO ECG only,RoboDINO-fold,281,0.57,0.503,0.635,0.576,0.574,0.017
+Arousal | extreme tertiles,RoboDINO + handcrafted,RoboDINO-fold,281,0.594,0.544,0.638,0.604,0.608,0.001
+Arousal | extreme tertiles,Random-init encoder,baseline,281,0.544,0.484,0.606,0.576,0.544,0.079
+Arousal | extreme tertiles,Handcrafted (same probe),baseline,281,0.573,0.512,0.627,0.587,0.569,0.014
+Arousal | extreme tertiles,Handcrafted LR k=40 (notebook pipeline),baseline,281,0.569,0.506,0.633,0.563,0.56,0.036
+Valence | median split,RoboDINO EEG+ECG,RoboDINO-fold,414,0.568,0.51,0.628,0.594,0.574,0.03
+Valence | median split,RoboDINO EEG only,RoboDINO-fold,414,0.59,0.535,0.643,0.611,0.595,0.007
+Valence | median split,RoboDINO ECG only,RoboDINO-fold,414,0.498,0.445,0.544,0.491,0.502,0.389
+Valence | median split,RoboDINO + handcrafted,RoboDINO-fold,414,0.577,0.527,0.625,0.605,0.594,0.002
+Valence | median split,Random-init encoder,baseline,414,0.465,0.411,0.52,0.484,0.473,0.784
+Valence | median split,Handcrafted (same probe),baseline,414,0.608,0.569,0.645,0.622,0.616,0.0
+Valence | median split,Handcrafted LR k=40 (notebook pipeline),baseline,414,0.632,0.59,0.675,0.67,0.646,0.0

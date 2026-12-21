@@ -1,0 +1,109 @@
+task,model,feats,n,balacc,ci_lo,ci_hi,auc,subj_mean,p_wilcoxon
+Valence | extreme tertiles,RoboDINO EEG+ECG <full>,RoboDINO-full,283,0.615,0.546,0.676,0.652,0.612,0.004
+Valence | extreme tertiles,RoboDINO EEG only <full>,RoboDINO-full,283,0.597,0.548,0.643,0.637,0.6,0.001
+Valence | extreme tertiles,RoboDINO ECG only <full>,RoboDINO-full,283,0.537,0.486,0.589,0.564,0.541,0.09
+Valence | extreme tertiles,RoboDINO + handcrafted <full>,RoboDINO-full,283,0.572,0.497,0.639,0.632,0.559,0.094
+Valence | extreme tertiles,Random-init encoder <full>,RoboDINO-full,283,0.527,0.476,0.582,0.534,0.531,0.199
+Valence | extreme tertiles,Handcrafted (same probe),baseline,283,0.579,0.527,0.629,0.612,0.576,0.01
+Valence | extreme tertiles,RoboDINO EEG+ECG (window probe) <full>,RoboDINO-full,283,0.625,0.563,0.686,0.662,0.628,0.0
+Valence | extreme tertiles,RoboDINO EEG only (window probe) <full>,RoboDINO-full,283,0.611,0.556,0.661,0.65,0.616,0.001
+Valence | extreme tertiles,Random-init encoder (window probe) <full>,RoboDINO-full,283,0.53,0.474,0.586,0.526,0.532,0.161
+Valence | extreme tertiles,Handcrafted LR k=40 (notebook pipeline),baseline,283,0.625,0.563,0.691,0.645,0.619,0.002
+Valence | extreme tertiles,Handcrafted Window-LR (same folds),baseline,283,0.633,0.583,0.678,0.694,0.623,0.0
+Arousal | extreme tertiles,RoboDINO EEG+ECG <full>,RoboDINO-full,281,0.566,0.5,0.628,0.604,0.566,0.026
+Arousal | extreme tertiles,RoboDINO EEG only <full>,RoboDINO-full,281,0.598,0.533,0.655,0.615,0.589,0.013
+Arousal | extreme tertiles,RoboDINO ECG only <full>,RoboDINO-full,281,0.541,0.486,0.596,0.548,0.54,0.096
+Arousal | extreme tertiles,RoboDINO + handcrafted <full>,RoboDINO-full,281,0.58,0.523,0.638,0.596,0.587,0.011
+Arousal | extreme tertiles,Random-init encoder <full>,RoboDINO-full,281,0.544,0.487,0.602,0.576,0.544,0.079
+Arousal | extreme tertiles,Handcrafted (same probe),baseline,281,0.573,0.516,0.633,0.587,0.569,0.014
+Arousal | extreme tertiles,RoboDINO EEG+ECG (window probe) <full>,RoboDINO-full,281,0.548,0.495,0.603,0.581,0.554,0.044
+Arousal | extreme tertiles,RoboDINO EEG only (window probe) <full>,RoboDINO-full,281,0.559,0.499,0.61,0.589,0.543,0.056
+Arousal | extreme tertiles,Random-init encoder (window probe) <full>,RoboDINO-full,281,0.588,0.523,0.649,0.634,0.598,0.002
+Arousal | extreme tertiles,Handcrafted LR k=40 (notebook pipeline),baseline,281,0.569,0.51,0.625,0.563,0.56,0.036
+Arousal | extreme tertiles,Handcrafted Window-LR (same folds),baseline,281,0.544,0.488,0.603,0.565,0.554,0.081
+Valence | median split,RoboDINO EEG+ECG <full>,RoboDINO-full,414,0.547,0.49,0.602,0.602,0.554,0.09
+Valence | median split,RoboDINO EEG only <full>,RoboDINO-full,414,0.602,0.559,0.639,0.651,0.609,0.0
+Valence | median split,RoboDINO ECG only <full>,RoboDINO-full,414,0.493,0.442,0.544,0.502,0.503,0.455
+Valence | median split,RoboDINO + handcrafted <full>,RoboDINO-full,414,0.602,0.545,0.658,0.637,0.607,0.002
+Valence | median split,Random-init encoder <full>,RoboDINO-full,414,0.465,0.411,0.519,0.484,0.473,0.784
+Valence | median split,Handcrafted (same probe),baseline,414,0.608,0.567,0.644,0.622,0.616,0.0
+Valence | median split,RoboDINO EEG+ECG (window probe) <full>,RoboDINO-full,414,0.634,0.586,0.684,0.637,0.643,0.0
+Valence | median split,RoboDINO EEG only (window probe) <full>,RoboDINO-full,414,0.618,0.575,0.663,0.644,0.621,0.0
+Valence | median split,Random-init encoder (window probe) <full>,RoboDINO-full,414,0.532,0.486,0.581,0.523,0.543,0.086
+Valence | median split,Handcrafted LR k=40 (notebook pipeline),baseline,414,0.632,0.589,0.674,0.67,0.646,0.0
+Valence | median split,Handcrafted Window-LR (same folds),baseline,414,0.64,0.594,0.691,0.681,0.636,0.0
+Valence residual | extreme tertiles,RoboDINO EEG+ECG <full>,RoboDINO-full,276,0.562,0.514,0.61,0.567,0.561,0.017
+Valence residual | extreme tertiles,RoboDINO EEG only <full>,RoboDINO-full,276,0.54,0.494,0.588,0.531,0.538,0.165
+Valence residual | extreme tertiles,RoboDINO ECG only <full>,RoboDINO-full,276,0.551,0.507,0.593,0.568,0.555,0.012
+Valence residual | extreme tertiles,RoboDINO + handcrafted <full>,RoboDINO-full,276,0.551,0.507,0.595,0.548,0.544,0.081
+Valence residual | extreme tertiles,Random-init encoder <full>,RoboDINO-full,276,0.543,0.489,0.599,0.568,0.543,0.085
+Valence residual | extreme tertiles,Handcrafted (same probe),baseline,276,0.518,0.461,0.574,0.547,0.511,0.258
+Valence residual | extreme tertiles,RoboDINO EEG+ECG (window probe) <full>,RoboDINO-full,276,0.514,0.461,0.574,0.543,0.509,0.422
+Valence residual | extreme tertiles,RoboDINO EEG only (window probe) <full>,RoboDINO-full,276,0.536,0.491,0.582,0.547,0.536,0.07
+Valence residual | extreme tertiles,Random-init encoder (window probe) <full>,RoboDINO-full,276,0.54,0.489,0.589,0.541,0.544,0.057
+Valence residual | extreme tertiles,Handcrafted LR k=40 (notebook pipeline),baseline,276,0.583,0.523,0.635,0.615,0.575,0.01
+Valence residual | extreme tertiles,Handcrafted Window-LR (same folds),baseline,276,0.54,0.487,0.581,0.577,0.53,0.195
+Valence | extreme tertiles,RoboDINO EEG+ECG <intra_only>,RoboDINO-intra_only,283,0.587,0.521,0.647,0.631,0.6,0.005
+Valence | extreme tertiles,RoboDINO EEG only <intra_only>,RoboDINO-intra_only,283,0.608,0.55,0.665,0.649,0.617,0.002
+Valence | extreme tertiles,RoboDINO ECG only <intra_only>,RoboDINO-intra_only,283,0.59,0.526,0.656,0.631,0.599,0.006
+Valence | extreme tertiles,RoboDINO + handcrafted <intra_only>,RoboDINO-intra_only,283,0.594,0.528,0.652,0.625,0.591,0.011
+Valence | extreme tertiles,Random-init encoder <intra_only>,RoboDINO-intra_only,283,0.527,0.474,0.579,0.534,0.531,0.199
+Valence | extreme tertiles,RoboDINO EEG+ECG (window probe) <intra_only>,RoboDINO-intra_only,283,0.625,0.57,0.688,0.654,0.639,0.0
+Valence | extreme tertiles,RoboDINO EEG only (window probe) <intra_only>,RoboDINO-intra_only,283,0.594,0.54,0.648,0.636,0.597,0.002
+Valence | extreme tertiles,Random-init encoder (window probe) <intra_only>,RoboDINO-intra_only,283,0.53,0.475,0.584,0.526,0.532,0.161
+Arousal | extreme tertiles,RoboDINO EEG+ECG <intra_only>,RoboDINO-intra_only,281,0.594,0.535,0.654,0.632,0.602,0.004
+Arousal | extreme tertiles,RoboDINO EEG only <intra_only>,RoboDINO-intra_only,281,0.577,0.525,0.628,0.589,0.58,0.005
+Arousal | extreme tertiles,RoboDINO ECG only <intra_only>,RoboDINO-intra_only,281,0.548,0.48,0.621,0.571,0.523,0.257
+Arousal | extreme tertiles,RoboDINO + handcrafted <intra_only>,RoboDINO-intra_only,281,0.583,0.514,0.645,0.634,0.587,0.007
+Arousal | extreme tertiles,Random-init encoder <intra_only>,RoboDINO-intra_only,281,0.544,0.488,0.6,0.576,0.544,0.079
+Arousal | extreme tertiles,RoboDINO EEG+ECG (window probe) <intra_only>,RoboDINO-intra_only,281,0.595,0.541,0.645,0.614,0.593,0.001
+Arousal | extreme tertiles,RoboDINO EEG only (window probe) <intra_only>,RoboDINO-intra_only,281,0.577,0.526,0.626,0.629,0.572,0.012
+Arousal | extreme tertiles,Random-init encoder (window probe) <intra_only>,RoboDINO-intra_only,281,0.588,0.526,0.644,0.634,0.598,0.002
+Valence | median split,RoboDINO EEG+ECG <intra_only>,RoboDINO-intra_only,414,0.567,0.537,0.599,0.577,0.575,0.001
+Valence | median split,RoboDINO EEG only <intra_only>,RoboDINO-intra_only,414,0.557,0.511,0.605,0.596,0.562,0.014
+Valence | median split,RoboDINO ECG only <intra_only>,RoboDINO-intra_only,414,0.542,0.494,0.587,0.566,0.557,0.023
+Valence | median split,RoboDINO + handcrafted <intra_only>,RoboDINO-intra_only,414,0.586,0.554,0.616,0.605,0.597,0.0
+Valence | median split,Random-init encoder <intra_only>,RoboDINO-intra_only,414,0.465,0.414,0.518,0.484,0.473,0.784
+Valence | median split,RoboDINO EEG+ECG (window probe) <intra_only>,RoboDINO-intra_only,414,0.604,0.562,0.651,0.62,0.612,0.0
+Valence | median split,RoboDINO EEG only (window probe) <intra_only>,RoboDINO-intra_only,414,0.589,0.554,0.629,0.621,0.596,0.0
+Valence | median split,Random-init encoder (window probe) <intra_only>,RoboDINO-intra_only,414,0.532,0.488,0.585,0.523,0.543,0.086
+Valence residual | extreme tertiles,RoboDINO EEG+ECG <intra_only>,RoboDINO-intra_only,276,0.511,0.452,0.573,0.504,0.509,0.307
+Valence residual | extreme tertiles,RoboDINO EEG only <intra_only>,RoboDINO-intra_only,276,0.504,0.443,0.562,0.482,0.5,0.559
+Valence residual | extreme tertiles,RoboDINO ECG only <intra_only>,RoboDINO-intra_only,276,0.543,0.477,0.609,0.554,0.544,0.128
+Valence residual | extreme tertiles,RoboDINO + handcrafted <intra_only>,RoboDINO-intra_only,276,0.533,0.47,0.593,0.494,0.528,0.239
+Valence residual | extreme tertiles,Random-init encoder <intra_only>,RoboDINO-intra_only,276,0.543,0.485,0.601,0.568,0.543,0.085
+Valence residual | extreme tertiles,RoboDINO EEG+ECG (window probe) <intra_only>,RoboDINO-intra_only,276,0.493,0.436,0.544,0.511,0.484,0.481
+Valence residual | extreme tertiles,RoboDINO EEG only (window probe) <intra_only>,RoboDINO-intra_only,276,0.5,0.446,0.547,0.456,0.499,0.506
+Valence residual | extreme tertiles,Random-init encoder (window probe) <intra_only>,RoboDINO-intra_only,276,0.54,0.491,0.591,0.541,0.544,0.057
+Valence | extreme tertiles,RoboDINO EEG+ECG <wide>,RoboDINO-wide,283,0.579,0.503,0.657,0.614,0.576,0.03
+Valence | extreme tertiles,RoboDINO EEG only <wide>,RoboDINO-wide,283,0.583,0.511,0.655,0.623,0.586,0.025
+Valence | extreme tertiles,RoboDINO ECG only <wide>,RoboDINO-wide,283,0.502,0.437,0.563,0.484,0.498,0.481
+Valence | extreme tertiles,RoboDINO + handcrafted <wide>,RoboDINO-wide,283,0.601,0.535,0.667,0.654,0.601,0.004
+Valence | extreme tertiles,Random-init encoder <wide>,RoboDINO-wide,283,0.53,0.473,0.59,0.554,0.534,0.233
+Valence | extreme tertiles,RoboDINO EEG+ECG (window probe) <wide>,RoboDINO-wide,283,0.53,0.471,0.591,0.587,0.53,0.177
+Valence | extreme tertiles,RoboDINO EEG only (window probe) <wide>,RoboDINO-wide,283,0.579,0.529,0.633,0.639,0.585,0.011
+Valence | extreme tertiles,Random-init encoder (window probe) <wide>,RoboDINO-wide,283,0.555,0.5,0.615,0.582,0.569,0.049
+Arousal | extreme tertiles,RoboDINO EEG+ECG <wide>,RoboDINO-wide,281,0.53,0.468,0.59,0.557,0.533,0.149
+Arousal | extreme tertiles,RoboDINO EEG only <wide>,RoboDINO-wide,281,0.587,0.527,0.643,0.616,0.595,0.005
+Arousal | extreme tertiles,RoboDINO ECG only <wide>,RoboDINO-wide,281,0.47,0.4,0.537,0.443,0.478,0.734
+Arousal | extreme tertiles,RoboDINO + handcrafted <wide>,RoboDINO-wide,281,0.566,0.503,0.623,0.572,0.571,0.032
+Arousal | extreme tertiles,Random-init encoder <wide>,RoboDINO-wide,281,0.566,0.503,0.631,0.581,0.55,0.133
+Arousal | extreme tertiles,RoboDINO EEG+ECG (window probe) <wide>,RoboDINO-wide,281,0.566,0.519,0.605,0.578,0.566,0.007
+Arousal | extreme tertiles,RoboDINO EEG only (window probe) <wide>,RoboDINO-wide,281,0.63,0.588,0.667,0.649,0.628,0.0
+Arousal | extreme tertiles,Random-init encoder (window probe) <wide>,RoboDINO-wide,281,0.57,0.506,0.633,0.604,0.56,0.06
+Valence | median split,RoboDINO EEG+ECG <wide>,RoboDINO-wide,414,0.566,0.525,0.606,0.603,0.575,0.01
+Valence | median split,RoboDINO EEG only <wide>,RoboDINO-wide,414,0.558,0.515,0.599,0.587,0.57,0.01
+Valence | median split,RoboDINO ECG only <wide>,RoboDINO-wide,414,0.505,0.454,0.556,0.497,0.492,0.589
+Valence | median split,RoboDINO + handcrafted <wide>,RoboDINO-wide,414,0.574,0.518,0.629,0.608,0.583,0.005
+Valence | median split,Random-init encoder <wide>,RoboDINO-wide,414,0.558,0.521,0.592,0.568,0.563,0.004
+Valence | median split,RoboDINO EEG+ECG (window probe) <wide>,RoboDINO-wide,414,0.53,0.483,0.582,0.584,0.538,0.172
+Valence | median split,RoboDINO EEG only (window probe) <wide>,RoboDINO-wide,414,0.588,0.539,0.64,0.626,0.6,0.001
+Valence | median split,Random-init encoder (window probe) <wide>,RoboDINO-wide,414,0.558,0.511,0.603,0.572,0.567,0.009
+Valence residual | extreme tertiles,RoboDINO EEG+ECG <wide>,RoboDINO-wide,276,0.511,0.459,0.555,0.519,0.513,0.248
+Valence residual | extreme tertiles,RoboDINO EEG only <wide>,RoboDINO-wide,276,0.518,0.463,0.57,0.536,0.515,0.404
+Valence residual | extreme tertiles,RoboDINO ECG only <wide>,RoboDINO-wide,276,0.467,0.41,0.521,0.452,0.457,0.932
+Valence residual | extreme tertiles,RoboDINO + handcrafted <wide>,RoboDINO-wide,276,0.478,0.415,0.54,0.507,0.469,0.808
+Valence residual | extreme tertiles,Random-init encoder <wide>,RoboDINO-wide,276,0.551,0.494,0.612,0.565,0.553,0.058
+Valence residual | extreme tertiles,RoboDINO EEG+ECG (window probe) <wide>,RoboDINO-wide,276,0.478,0.44,0.516,0.48,0.47,0.909
+Valence residual | extreme tertiles,RoboDINO EEG only (window probe) <wide>,RoboDINO-wide,276,0.486,0.44,0.525,0.509,0.479,0.616
+Valence residual | extreme tertiles,Random-init encoder (window probe) <wide>,RoboDINO-wide,276,0.554,0.502,0.609,0.551,0.553,0.033

@@ -1,0 +1,22 @@
+run,task,features,balacc,p_vs_chance,diff_vs_EEG,p_paired_vs_EEG
+(handcrafted only),Valence | extreme tertiles,HRV only (7 features),0.459,0.079,,
+intra_only,Valence | extreme tertiles,EEG,0.608,0.003,0.0,
+intra_only,Valence | extreme tertiles,EEG + HRV features,0.565,0.057,-0.042,0.004
+intra_only,Valence | extreme tertiles,EEG + ECG-CNN embedding,0.587,0.01,-0.021,0.926
+full,Valence | extreme tertiles,EEG,0.597,0.002,0.0,
+full,Valence | extreme tertiles,EEG + HRV features,0.59,0.004,-0.007,0.981
+full,Valence | extreme tertiles,EEG + ECG-CNN embedding,0.615,0.007,0.018,0.74
+(handcrafted only),Valence | median split,HRV only (7 features),0.476,0.322,,
+intra_only,Valence | median split,EEG,0.557,0.028,0.0,
+intra_only,Valence | median split,EEG + HRV features,0.549,0.104,-0.008,0.654
+intra_only,Valence | median split,EEG + ECG-CNN embedding,0.567,0.001,0.01,0.546
+full,Valence | median split,EEG,0.602,0.001,0.0,
+full,Valence | median split,EEG + HRV features,0.59,0.004,-0.011,0.209
+full,Valence | median split,EEG + ECG-CNN embedding,0.547,0.181,-0.054,0.022
+(handcrafted only),Arousal | extreme tertiles,HRV only (7 features),0.58,0.067,,
+intra_only,Arousal | extreme tertiles,EEG,0.577,0.01,0.0,
+intra_only,Arousal | extreme tertiles,EEG + HRV features,0.541,0.123,-0.036,0.115
+intra_only,Arousal | extreme tertiles,EEG + ECG-CNN embedding,0.594,0.008,0.018,0.239
+full,Arousal | extreme tertiles,EEG,0.598,0.026,0.0,
+full,Arousal | extreme tertiles,EEG + HRV features,0.594,0.018,-0.004,0.569
+full,Arousal | extreme tertiles,EEG + ECG-CNN embedding,0.566,0.051,-0.032,0.296

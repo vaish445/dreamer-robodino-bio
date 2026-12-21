@@ -1,0 +1,31 @@
+run,task,probe,A,B,diff_mean,wins,losses,p_raw,p_holm
+intra_only,Valence | extreme tertiles,EEG (trial),RoboDINO EEG,random-init (mean of draws),0.035,14,9,0.247,1.0
+intra_only,Valence | extreme tertiles,EEG (trial),RoboDINO EEG,handcrafted LR k=40,-0.002,7,11,0.931,1.0
+intra_only,Valence | extreme tertiles,EEG (window),RoboDINO EEG,random-init (mean of draws),0.02,14,9,0.501,1.0
+intra_only,Valence | extreme tertiles,EEG (window),RoboDINO EEG,handcrafted Window-LR,-0.026,10,11,0.321,1.0
+intra_only,Valence | median split,EEG (trial),RoboDINO EEG,random-init (mean of draws),-0.003,10,13,0.988,1.0
+intra_only,Valence | median split,EEG (trial),RoboDINO EEG,handcrafted LR k=40,-0.084,5,15,0.005,0.136
+intra_only,Valence | median split,EEG (window),RoboDINO EEG,random-init (mean of draws),0.032,14,9,0.105,1.0
+intra_only,Valence | median split,EEG (window),RoboDINO EEG,handcrafted Window-LR,-0.039,5,15,0.073,1.0
+intra_only,Arousal | extreme tertiles,EEG (trial),RoboDINO EEG,random-init (mean of draws),0.059,15,8,0.023,0.653
+intra_only,Arousal | extreme tertiles,EEG (trial),RoboDINO EEG,handcrafted LR k=40,0.02,12,8,0.401,1.0
+intra_only,Arousal | extreme tertiles,EEG (window),RoboDINO EEG,random-init (mean of draws),0.048,14,8,0.092,1.0
+intra_only,Arousal | extreme tertiles,EEG (window),RoboDINO EEG,handcrafted Window-LR,0.019,10,11,0.357,1.0
+full,Valence | extreme tertiles,EEG (trial),RoboDINO EEG,random-init (mean of draws),0.018,14,8,0.427,1.0
+full,Valence | extreme tertiles,EEG (trial),RoboDINO EEG,handcrafted LR k=40,-0.019,9,11,0.513,1.0
+full,Valence | extreme tertiles,EEG (window),RoboDINO EEG,random-init (mean of draws),0.038,12,11,0.223,1.0
+full,Valence | extreme tertiles,EEG (window),RoboDINO EEG,handcrafted Window-LR,-0.007,11,10,0.728,1.0
+full,Valence | median split,EEG (trial),RoboDINO EEG,random-init (mean of draws),0.045,16,6,0.039,1.0
+full,Valence | median split,EEG (trial),RoboDINO EEG,handcrafted LR k=40,-0.037,10,11,0.211,1.0
+full,Valence | median split,EEG (window),RoboDINO EEG,random-init (mean of draws),0.057,16,7,0.015,0.431
+full,Valence | median split,EEG (window),RoboDINO EEG,handcrafted Window-LR,-0.015,7,12,0.314,1.0
+full,Arousal | extreme tertiles,EEG (trial),RoboDINO EEG,random-init (mean of draws),0.067,17,6,0.061,1.0
+full,Arousal | extreme tertiles,EEG (trial),RoboDINO EEG,handcrafted LR k=40,0.029,13,7,0.322,1.0
+full,Arousal | extreme tertiles,EEG (window),RoboDINO EEG,random-init (mean of draws),0.019,15,8,0.36,1.0
+full,Arousal | extreme tertiles,EEG (window),RoboDINO EEG,handcrafted Window-LR,-0.01,11,10,0.728,1.0
+full vs intra_only,Valence | extreme tertiles,EEG (trial),full,intra_only,-0.017,10,10,0.422,1.0
+full vs intra_only,Valence | extreme tertiles,EEG (window),full,intra_only,0.019,9,6,0.532,1.0
+full vs intra_only,Valence | median split,EEG (trial),full,intra_only,0.048,13,9,0.069,1.0
+full vs intra_only,Valence | median split,EEG (window),full,intra_only,0.025,11,9,0.433,1.0
+full vs intra_only,Arousal | extreme tertiles,EEG (trial),full,intra_only,0.009,13,10,0.726,1.0
+full vs intra_only,Arousal | extreme tertiles,EEG (window),full,intra_only,-0.029,10,12,0.475,1.0

@@ -1,0 +1,26 @@
+task,model,feats,n,acc,balacc,ci_lo,ci_hi,auc,prec,rec,f1,subj_mean,p_wilcoxon,p_perm
+Valence | extreme tertiles,SVM,EEG+ECG,283,0.604,0.604,0.547,0.659,0.63,0.604,0.604,0.604,0.599,0.002,0.015
+Valence | extreme tertiles,LogReg,EEG+ECG,283,0.601,0.601,0.544,0.659,0.653,0.601,0.601,0.601,0.586,0.016,
+Valence | extreme tertiles,LDA,EEG+ECG,283,0.611,0.611,0.553,0.665,0.653,0.612,0.611,0.611,0.598,0.005,
+Valence | extreme tertiles,Window-LR,EEG+ECG,283,0.647,0.647,0.605,0.687,0.699,0.648,0.647,0.646,0.639,0.0,
+Valence | extreme tertiles,Ensemble,EEG+ECG,283,0.618,0.618,0.565,0.666,0.669,0.618,0.618,0.618,0.611,0.002,
+Arousal | extreme tertiles,SVM,EEG+ECG,281,0.601,0.601,0.551,0.655,0.6,0.601,0.601,0.601,0.611,0.001,0.015
+Arousal | extreme tertiles,LogReg,EEG+ECG,281,0.559,0.559,0.487,0.626,0.553,0.559,0.559,0.559,0.547,0.064,
+Arousal | extreme tertiles,LDA,EEG+ECG,281,0.562,0.562,0.488,0.636,0.549,0.562,0.562,0.562,0.549,0.043,
+Arousal | extreme tertiles,Window-LR,EEG+ECG,281,0.566,0.566,0.502,0.627,0.576,0.566,0.566,0.566,0.572,0.033,
+Arousal | extreme tertiles,Ensemble,EEG+ECG,281,0.584,0.584,0.523,0.648,0.577,0.584,0.584,0.584,0.577,0.007,
+Valence | median split,SVM,EEG+ECG,414,0.633,0.613,0.571,0.658,0.642,0.615,0.613,0.614,0.606,0.0,0.005
+Valence | median split,LogReg,EEG+ECG,414,0.626,0.627,0.585,0.669,0.674,0.622,0.627,0.62,0.639,0.0,
+Valence | median split,LDA,EEG+ECG,414,0.669,0.641,0.604,0.683,0.669,0.651,0.641,0.643,0.659,0.0,
+Valence | median split,Window-LR,EEG+ECG,414,0.645,0.638,0.592,0.683,0.684,0.634,0.638,0.635,0.634,0.001,
+Valence | median split,Ensemble,EEG+ECG,414,0.638,0.624,0.593,0.658,0.68,0.623,0.624,0.624,0.637,0.0,
+Arousal | median split,SVM,EEG+ECG,414,0.548,0.526,0.488,0.562,0.504,0.525,0.526,0.524,0.52,0.161,0.269
+Arousal | median split,LogReg,EEG+ECG,414,0.553,0.541,0.487,0.597,0.528,0.539,0.541,0.536,0.54,0.081,
+Arousal | median split,LDA,EEG+ECG,414,0.611,0.529,0.48,0.578,0.531,0.544,0.529,0.514,0.527,0.177,
+Arousal | median split,Window-LR,EEG+ECG,414,0.524,0.513,0.466,0.564,0.515,0.512,0.513,0.508,0.521,0.279,
+Arousal | median split,Ensemble,EEG+ECG,414,0.565,0.525,0.477,0.573,0.527,0.526,0.525,0.525,0.524,0.148,
+Valence | extreme tertiles,Nested-CV,EEG+ECG,283,0.629,0.629,0.573,0.684,0.637,0.629,0.629,0.629,0.618,0.002,
+Arousal | extreme tertiles,Nested-CV,EEG+ECG,281,0.591,0.59,0.522,0.653,0.575,0.591,0.59,0.59,0.584,0.004,
+Valence residual | extreme tertiles,SVM,EEG+ECG,276,0.576,0.576,0.527,0.629,0.596,0.576,0.576,0.576,0.571,0.024,
+Clip-prior oracle (no EEG),oracle,-,283,0.915,0.915,,,0.96,,,,,,
+VA quadrants (4-class),LogReg,EEG+ECG,414,0.295,0.296,,,,0.288,0.296,0.287,,,

@@ -1,0 +1,31 @@
+# Dataset (licensed & >100 MB GitHub limit — download separately)
+DREAMER.mat
+*.mat
+
+# Python / virtual environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Smoke-test scratch artifacts
+dreamer_v2_out/
+*_smoke_*.ipynb
+
+# Redundant intermediate run notebooks (original + final all-21 executed are kept)
+notebook13501edd6d_real_clean.ipynb
+notebook13501edd6d_real_executed.ipynb
+notebook13501edd6d_all21_clean.ipynb
+
+# Large regenerable caches & run logs
+dreamer_v2_real_out/features_*.pkl
+dreamer_v2_real_out/*.log
+
+# Trained PyTorch checkpoints (~89 MB total; remove this line or use GitHub Releases if you want to publish them)
+dreamer_v2_real_out/*.pt
+
+# OS files
+Thumbs.db
+.DS_Store

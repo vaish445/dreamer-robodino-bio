@@ -1,0 +1,16 @@
+# Section 16 summary (auto-generated)
+
+- **intra_only | Valence | extreme tertiles | EEG (trial)**: 0.608 vs random null 0.578+/-0.030 (max 0.633, p_emp=0.190) -> indistinguishable from random-init; vs handcrafted -0.002 (wins 7/losses 11, Holm p=1.000); seeds=1
+- **intra_only | Valence | extreme tertiles | EEG (window)**: 0.594 vs random null 0.576+/-0.026 (max 0.625, p_emp=0.333) -> indistinguishable from random-init; vs handcrafted -0.026 (wins 10/losses 11, Holm p=1.000); seeds=1
+- **intra_only | Valence | median split | EEG (trial)**: 0.557 vs random null 0.558+/-0.028 (max 0.600, p_emp=0.714) -> indistinguishable from random-init; vs handcrafted -0.084 (wins 5/losses 15, Holm p=0.136); seeds=1
+- **intra_only | Valence | median split | EEG (window)**: 0.589 vs random null 0.557+/-0.025 (max 0.606, p_emp=0.143) -> indistinguishable from random-init; vs handcrafted -0.039 (wins 5/losses 15, Holm p=1.000); seeds=1
+- **intra_only | Arousal | extreme tertiles | EEG (trial)**: 0.577 vs random null 0.520+/-0.036 (max 0.630, p_emp=0.095) -> above random-init draws but not significant after correction; vs handcrafted +0.020 (wins 12/losses 8, Holm p=1.000); seeds=1
+- **intra_only | Arousal | extreme tertiles | EEG (window)**: 0.577 vs random null 0.525+/-0.035 (max 0.605, p_emp=0.143) -> indistinguishable from random-init; vs handcrafted +0.019 (wins 10/losses 11, Holm p=1.000); seeds=1
+- **full | Valence | extreme tertiles | EEG (trial)**: 0.597 vs random null 0.578+/-0.030 (max 0.633, p_emp=0.381) -> indistinguishable from random-init; vs handcrafted -0.019 (wins 9/losses 11, Holm p=1.000); seeds=1
+- **full | Valence | extreme tertiles | EEG (window)**: 0.611 vs random null 0.576+/-0.026 (max 0.625, p_emp=0.143) -> indistinguishable from random-init; vs handcrafted -0.007 (wins 11/losses 10, Holm p=1.000); seeds=1
+- **full | Valence | median split | EEG (trial)**: 0.602 vs random null 0.558+/-0.028 (max 0.600, p_emp=0.048) -> above random-init draws but not significant after correction; vs handcrafted -0.037 (wins 10/losses 11, Holm p=1.000); seeds=1
+- **full | Valence | median split | EEG (window)**: 0.618 vs random null 0.557+/-0.025 (max 0.606, p_emp=0.048) -> above random-init draws but not significant after correction; vs handcrafted -0.015 (wins 7/losses 12, Holm p=1.000); seeds=1
+- **full | Arousal | extreme tertiles | EEG (trial)**: 0.598 vs random null 0.520+/-0.036 (max 0.630, p_emp=0.095) -> above random-init draws but not significant after correction; vs handcrafted +0.029 (wins 13/losses 7, Holm p=1.000); seeds=1
+- **full | Arousal | extreme tertiles | EEG (window)**: 0.559 vs random null 0.525+/-0.035 (max 0.605, p_emp=0.143) -> indistinguishable from random-init; vs handcrafted -0.010 (wins 11/losses 10, Holm p=1.000); seeds=1
+- label-fraction 10% [intra_only | Arousal | extreme tertiles]: RoboDINO 0.573 | random-init 0.514 | handcrafted 0.535
+- label-fraction 10% [intra_only | Valence | extreme tertiles]: RoboDINO 0.558 | random-init 0.521 | handcrafted 0.540

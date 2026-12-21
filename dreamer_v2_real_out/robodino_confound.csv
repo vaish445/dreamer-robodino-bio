@@ -1,0 +1,11 @@
+run,features,clip_id_acc,chance,two_stage_valence_balacc,two_stage_auc
+full,RoboDINO EEG+ECG,0.082,0.056,0.555,0.595
+full,RoboDINO EEG only,0.118,0.056,0.59,0.627
+full,Random-init encoder,0.101,0.056,0.477,0.526
+-,Handcrafted,0.143,0.056,0.544,0.542
+intra_only,RoboDINO EEG+ECG,0.123,0.056,0.562,0.598
+intra_only,RoboDINO EEG only,0.118,0.056,0.583,0.614
+intra_only,Random-init encoder,0.101,0.056,0.477,0.526
+wide,RoboDINO EEG+ECG,0.111,0.056,0.516,0.576
+wide,RoboDINO EEG only,0.094,0.056,0.572,0.644
+wide,Random-init encoder,0.097,0.056,0.491,0.497
