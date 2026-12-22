@@ -49,6 +49,8 @@ This study rigorously evaluates **subject-disjoint emotion recognition** on the 
 | Valence \| extreme tertiles | SVM | 0.604 | 0.547–0.659 | 0.630 | 0.002 | 0.015 |
 | **Arousal \| extreme tertiles** | **Nested-CV (headline)** | **0.590** | 0.522–0.653 | 0.575 | 0.004 | — |
 | Arousal \| extreme tertiles | SVM | 0.601 | 0.551–0.655 | 0.600 | 0.001 | 0.015 |
+| **Dominance \| extreme tertiles** | **LogReg / Nested-CV** | **0.596 / 0.582** | 0.538–0.662 | 0.624 / 0.619 | — | — |
+| Dominance \| extreme tertiles | LDA / SVM | 0.593 / 0.574 | 0.523–0.665 | 0.619 / 0.598 | — | — |
 | Valence \| median split | LDA / Window-LR | 0.641 / 0.638 | 0.604–0.683 | 0.669 / 0.684 | <0.001 | — |
 | Arousal \| median split | Ensemble / SVM | 0.525 / 0.526 | 0.477–0.573 | 0.527 / 0.504 | 0.148–0.161 | 0.269 |
 | VA quadrants (4-class) | LogReg | 0.296 | — | — | — | *(chance 0.25)* |
@@ -152,3 +154,34 @@ All Section 16 re-evaluations reproduced Section 15 **identically to 3 decimal p
   - Section 16: [s16_null_comparison.csv](file:///c:/Users/vaishnavi%20bhandary/Desktop/New%20project/dreamer_v2_real_out/s16_null_comparison.csv), [s16_paired_tests_holm.csv](file:///c:/Users/vaishnavi%20bhandary/Desktop/New%20project/dreamer_v2_real_out/s16_paired_tests_holm.csv), [s16_hrv.csv](file:///c:/Users/vaishnavi%20bhandary/Desktop/New%20project/dreamer_v2_real_out/s16_hrv.csv), [s16_label_fraction.csv](file:///c:/Users/vaishnavi%20bhandary/Desktop/New%20project/dreamer_v2_real_out/s16_label_fraction.csv), [s16_robustness.csv](file:///c:/Users/vaishnavi%20bhandary/Desktop/New%20project/dreamer_v2_real_out/s16_robustness.csv), [s16_summary.md](file:///c:/Users/vaishnavi%20bhandary/Desktop/New%20project/dreamer_v2_real_out/s16_summary.md)
   - **20 saved model checkpoints:** `dreamer_v2_real_out/robodino_*.pt` (`s0_f0..f4`, `full_s0_f0..f4`, `intra_only_s0_f0..f4`, `wide_s0_f0..f4`)
   - **5 high-DPI report PNGs:** `dreamer_v2_real_out/report_figures/report_fig{1..5}_*.png`
+
+---
+
+## 9. Track 2 — Phase 1 & Phase 2 `DINO → ViT` Transformers (Unified: Valence, Arousal & Dominance)
+
+True 1D Patch-Token Vision Transformer (`SignalViT`: `patch=16` → 32 tokens, `d_model=128`, 4 layers, 4 heads) executed in the exact sequence **Phase 1 Unimodal (`EEG 512×14` DINO→ViT, `ECG 512×2` DINO→ViT) → Phase 2 Multimodal (`EEG+ECG 512×16` DINO→ViT)** across **Valence, Arousal, and Dominance** (5-fold subject-disjoint CV, 45/45 checkpoints).
+
+| Emotion | Phase | Modality | Shape | Model | Accuracy | BalAcc | F1 (Macro) | Sensitivity | Specificity | ROC-AUC | MCC |
+|---|---|---|---|---|---:|---:|---:|---:|---:|---:|---:|
+| **Valence** (`n=283`) | Phase 1 | EEG | `(512, 14)` | **DINO** | **0.6148** | **0.6148** | **0.6147** | **0.5957** | 0.6338 | 0.6156 | **0.2297** |
+| Valence (`n=283`) | Phase 1 | EEG | `(512, 14)` | ViT | 0.6078 | 0.6076 | 0.6071 | 0.5674 | **0.6479** | **0.6398** | 0.2160 |
+| Valence (`n=283`) | Phase 1 | ECG | `(512, 2)` | DINO | 0.4982 | 0.4983 | 0.4982 | 0.5035 | 0.4930 | 0.5312 | -0.0035 |
+| Valence (`n=283`) | Phase 1 | ECG | `(512, 2)` | ViT | 0.5548 | 0.5545 | 0.5523 | 0.4823 | 0.6268 | 0.5068 | 0.1102 |
+| Valence (`n=283`) | Phase 2 | EEG+ECG | `(512, 16)` | DINO | 0.5654 | 0.5653 | 0.5652 | 0.5461 | 0.5845 | 0.5940 | 0.1307 |
+| Valence (`n=283`) | Phase 2 | EEG+ECG | `(512, 16)` | ViT | 0.5724 | 0.5722 | 0.5707 | 0.5106 | 0.6338 | 0.6092 | 0.1456 |
+| Arousal (`n=281`) | Phase 1 | EEG | `(512, 14)` | DINO | 0.5765 | 0.5763 | 0.5762 | 0.5540 | 0.5986 | **0.5994** | 0.1527 |
+| Arousal (`n=281`) | Phase 1 | EEG | `(512, 14)` | ViT | 0.5801 | 0.5793 | 0.5772 | 0.5036 | **0.6549** | 0.5839 | 0.1604 |
+| **Arousal** (`n=281`) | Phase 1 | ECG | `(512, 2)` | **DINO** | **0.5836** | **0.5837** | **0.5836** | **0.5899** | 0.5775 | 0.5846 | **0.1674** |
+| Arousal (`n=281`) | Phase 1 | ECG | `(512, 2)` | ViT | 0.4911 | 0.4921 | 0.4867 | **0.5899** | 0.3944 | 0.5124 | -0.0160 |
+| Arousal (`n=281`) | Phase 2 | EEG+ECG | `(512, 16)` | DINO | 0.5374 | 0.5373 | 0.5373 | 0.5324 | 0.5423 | 0.5209 | 0.0746 |
+| Arousal (`n=281`) | Phase 2 | EEG+ECG | `(512, 16)` | ViT | 0.5587 | 0.5584 | 0.5583 | 0.5324 | 0.5845 | 0.5923 | 0.1170 |
+| **Dominance** (`n=280`) | Phase 1 | EEG | `(512, 14)` | **DINO** | **0.6036** | **0.6039** | **0.6034** | **0.5775** | **0.6304** | **0.6185** | **0.2081** |
+| Dominance (`n=280`) | Phase 1 | EEG | `(512, 14)` | ViT | 0.4786 | 0.4788 | 0.4785 | 0.4648 | 0.4928 | 0.4802 | -0.0425 |
+| Dominance (`n=280`) | Phase 1 | ECG | `(512, 2)` | DINO | 0.5429 | 0.5434 | 0.5425 | 0.5070 | 0.5797 | 0.5343 | 0.0870 |
+| Dominance (`n=280`) | Phase 1 | ECG | `(512, 2)` | ViT | 0.5071 | 0.5064 | 0.5055 | 0.5563 | 0.4565 | 0.5280 | 0.0129 |
+| Dominance (`n=280`) | Phase 2 | EEG+ECG | `(512, 16)` | DINO | 0.5786 | 0.5787 | 0.5786 | 0.5704 | 0.5870 | 0.6001 | 0.1574 |
+| Dominance (`n=280`) | Phase 2 | EEG+ECG | `(512, 16)` | ViT | 0.5286 | 0.5296 | 0.5266 | 0.4577 | 0.6014 | 0.4969 | 0.0598 |
+
+- **Full visual report (8 charts):** [dino_vit_out/dino_vit_visual_report.md](dino_vit_out/dino_vit_visual_report.md)
+- **Unified 18-row CSV:** [dino_vit_out/dino_vit_comparison_table.csv](dino_vit_out/dino_vit_comparison_table.csv)
+- **Key Track 2 insight:** DINO beat supervised ViT on **every modality for Dominance** (`EEG`: `+12.5 pp`, outperforming classical Dominance baselines too!), and ECG DINO led Arousal (`0.5837`) while remaining near chance on Valence (`0.4983`).

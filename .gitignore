@@ -22,9 +22,11 @@ notebook13501edd6d_all21_clean.ipynb
 # Large regenerable caches & run logs
 dreamer_v2_real_out/features_*.pkl
 dreamer_v2_real_out/*.log
+dino_vit_out/windows_16ch_512.npz
 
-# Trained PyTorch checkpoints (~89 MB total; remove this line or use GitHub Releases if you want to publish them)
+# Trained PyTorch checkpoints (excluded to keep repo fast & lightweight; use GitHub Releases if publishing)
 dreamer_v2_real_out/*.pt
+dino_vit_out/ckpts/*.pt
 
 # OS files
 Thumbs.db
