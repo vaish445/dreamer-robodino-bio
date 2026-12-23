@@ -1,4 +1,4 @@
-﻿# Phase 1 & Phase 2 Report: DINO vs ViT Transformers on Raw `DREAMER.mat`
+# Phase 1 & Phase 2 Report: DINO vs ViT Transformers on Raw `DREAMER.mat`
 
 > **Exact sequence executed:**  
 > - **Phase 1 (Unimodal):** `EEG (512 × 14)` DINO → ViT, then `ECG (512 × 2)` DINO → ViT  
